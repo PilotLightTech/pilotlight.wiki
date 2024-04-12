@@ -1,0 +1,4 @@
+Welcome to the Pilot Light wiki!
+
+## How Do I Contribute?
+For those wishing to contribute, first find an issue you would like to work on that is listed in the [issue list](https://github.com/PilotLightTech/pilotlight/issues) and leave a comment so we can assign you to the issue. Next make sure you checkout the coding [style guide](https://github.com/PilotLightTech/pilotlight/wiki/Style-Guide). Once the work is complete, checkout the [contributing page](https://github.com/PilotLightTech/pilotlight/wiki/Contributing) for information on commit message format and branch naming. Finally, just open a pull request!
