@@ -17,7 +17,7 @@ If you are using **Visual Studio Code**, run `python setup.py` from terminal to 
 From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone --recursive https://github.com/pilot-light/pilotlight
-cd pilotlight/tools
+cd pilotlight/scripts
 python gen_build.py
 python download_assets.py
 cd ../src
@@ -38,7 +38,7 @@ Binaries will be in _pilotlight/out/_.
 From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone --recursive https://github.com/pilot-light/pilotlight
-cd pilotlight/tools
+cd pilotlight/scripts
 python3 gen_build.py
 python3 download_assets.py
 cd ../src
@@ -57,7 +57,7 @@ Binaries will be in _pilotlight/out/_.
 From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone --recursive https://github.com/pilot-light/pilotlight
-cd pilotlight/tools
+cd pilotlight/scripts
 python3 gen_build.py
 python3 download_assets.py
 cd ../src
