@@ -51,6 +51,7 @@ Binaries will be in _pilotlight/out/_.
 
 ### Requirements
 * [git](https://git-scm.com)
+* [Vulkan SDK](https://www.lunarg.com/vulkan-sdk/)
 * **Xcode**
 
 ### Instructions
