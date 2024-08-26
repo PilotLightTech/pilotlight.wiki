@@ -30,9 +30,7 @@ Binaries will be in _pilotlight/out/_.
 ### Requirements
 * [git](https://git-scm.com)
 * [Vulkan SDK](https://www.lunarg.com/vulkan-sdk/)
-* libx11-dev (`sudo apt install libx11-dev`)
-* libxkbcommon-x11-dev (`sudo apt install libxkbcommon-x11-dev`)
-* libx11-xcb-dev (`sudo apt install libx11-xcb-dev`)
+* X11 & XCB (`sudo apt install libx11-dev libx11-xcb-dev libxkbcommon-x11-dev libxcb-cursor-dev libxxcb-xfixes0-dev libxcb-keysyms1-dev`)
 
 ### Instructions
 From within a local directory, enter the following commands in your terminal:
