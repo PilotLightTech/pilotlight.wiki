@@ -210,7 +210,7 @@ flowchart BT
 ```
 
 ## Potential Reviewers
-Before comfortably marking many of the existing APIs as **1.0**, We'd like to get more eyes on them. At the moment the priority is **NOT** new features or implementation details. Many of these APIs are extremely minimal and that's on purpose and can be added to later.
+Before comfortably marking many of the existing APIs as **1.0**, we'd like to get more eyes on them. At the moment the priority is **NOT** new features or implementation details. Many of these APIs are extremely minimal and that's on purpose and can be added to later.
 
 ### Extendable
 The 1st priority of these reviews is ensuring the APIs going into **1.0** do not box us in. An example of this could be something like this:
@@ -224,7 +224,7 @@ plShaderModule pl_compile_glsl(const char* pcShader, const char* pcEntryFunc, bo
 plShaderModule pl_compile_glsl(const char* pcShader, const char* pcEntryFunc, plShaderOptions*);
 ```
 
-In this particular case, some obvious though into the compiling shaders would have quickly revealed many additional parameters you may or may not want to add in the future. With the initial design, you would be forced to either break the API or add additional functions (further complicating the API). A better design in this case would be to pack options into a struct so additional members could be added in the future. This is **not** to say we should just have this apply to every function. Simplicity plays an important factor and if there truly is no foreseeable reason to need more parameters, then choose the simpler API.
+In this particular case, some obvious thought into the compiling shaders would have quickly revealed many additional parameters you may or may not want to add in the future. With the initial design, you would be forced to either break the API or add additional functions (further complicating the API). A better design in this case would be to pack options into a struct so additional members could be added in the future. This is **not** to say we should just have this apply to every function. Simplicity plays an important factor and if there truly is no foreseeable reason to need more parameters, then choose the simpler API.
 
 The "tools" for adding additional functionality looks something like this:
 1. Add additional flags 
