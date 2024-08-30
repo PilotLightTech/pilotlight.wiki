@@ -19,8 +19,8 @@ The status symbols found below will be used throughout this document, but I will
 | 🟢 | Review Needed | Candidate for 1.0. Just need more eyes on the API |
 | 🟡 | Beta | Most of the API is stable but there are known changes needed |
 | 🔴 | Active Development | API is under active development and subject to frequent changes |
-| :memo: | Documentation Needed |
-| :traffic_light: | Tests Needed |
+| :memo: | Documentation Needed | This doesn't hold up 1.0 |
+| :traffic_light: | Tests Needed | This doesn't hold up 1.0 |
 
 ### Core
 The _**Core**_ of _Pilot Light_ is very small and entirely contained in the [src](https://github.com/PilotLightTech/pilotlight/tree/master/src) directory.
@@ -81,7 +81,8 @@ The _**Libraries**_ are referring to the [STB](https://github.com/nothings/stb) 
 | Testing | 🟢 :memo: | [pl_test.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_test.h) | minimal testing library |
 
 ## Extension Interdependencies
-From an API standpoint, most of the extensions are standalone. However, it is worth noting that their standard internal implementations do have interdependencies. Extensions are meant to be built upon by users however we do try to minimize interdependencies internally. For reference, the current interdependencies can be seen in the graph below:
+From an API standpoint, most of the extensions are standalone. However, it is worth noting that some of their internal implementations do have interdependencies. Extensions are meant to be built upon by users however we do try to minimize interdependencies internally. For reference, the current interdependencies can be seen in the graph below:
+
 ```mermaid
 flowchart BT
     stats((stats))
@@ -257,4 +258,4 @@ pl_realloc(iData, 0);
 
 This is a more compact design. For users who prefer the less compact design, that can easily be created on top with either macros, inline functions, or regular functions.
 
-More examples will be added.
+More examples will be added. Please open an issue to discuss any review items.
