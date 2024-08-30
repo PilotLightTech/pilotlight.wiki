@@ -1,12 +1,63 @@
 ## Table of Contents
 
+* [Potential Reviewers](#potential-reviewers)
 * [Status](#status)
   * [Legend](#status-legend)
   * [Core](#core)
   * [Extensions](#extensions)
   * [Libraries](#libraries)
 * [Extension Interdependencies](#extension-interdependencies)
-* [Potential Reviewers](#potential-reviewers)
+
+## Potential Reviewers
+Before comfortably marking many of the existing APIs as **1.0**, we'd like to get more eyes on them. At the moment the priority is **NOT** new features or implementation details. Many of these APIs are extremely minimal and that's on purpose and can be added to later.
+
+### Extendable
+The 1st priority of these reviews is ensuring the APIs going into **1.0** do not box us in. An example of this could be something like this:
+
+```c
+
+// initial design
+plShaderModule pl_compile_glsl(const char* pcShader, const char* pcEntryFunc, bool bIncludeDebugInfo);
+
+// better design
+plShaderModule pl_compile_glsl(const char* pcShader, const char* pcEntryFunc, plShaderOptions*);
+```
+
+In this particular case, some obvious thought into the compiling shaders would have quickly revealed many additional parameters you may or may not want to add in the future. With the initial design, you would be forced to either break the API or add additional functions (further complicating the API). A better design in this case would be to pack options into a struct so additional members could be added in the future. This is **not** to say we should just have this apply to every function. Simplicity plays an important factor and if there truly is no foreseeable reason to need more parameters, then choose the simpler API.
+
+The "tools" for adding additional functionality looks something like this:
+1. Add additional flags 
+2. Add additional members to descriptor/options parameter
+3. Add "extended" version function with new parameters `pl_compile_glsl_ext(...)`
+4. Add new function
+These are in order of preference.
+
+### Compacting
+
+Another thing to consider is "compacting" an API. For example:
+
+```c
+// typical memory allocation functions
+void* pl_alloc(size_t);          // allocate new memory
+void  pl_free(void*);            // free memory
+void* pl_realloc(void*, size_t); // reallocate memory
+```
+If you spent some time considering this API, you'd realize the API can be simplified to just the `pl_realloc(...)`. For reallocations, just use the function like expected. To free memory, pass in the pointer and a size of 0. To allocator for the first time, just pass **NULL** for the data and a size > 0:
+
+```c
+// allocate new memory
+int* iData = pl_realloc(NULL, 1024);
+
+// reallocate memory
+iData = pl_realloc(iData, 2048);
+
+// free memory
+pl_realloc(iData, 0);
+```
+
+This is a more compact design. For users who prefer the less compact design, that can easily be created on top with either macros, inline functions, or regular functions.
+
+More examples will be added. Please open an issue to discuss any review items.
 
 ## Status
 
@@ -208,54 +259,3 @@ flowchart BT
     math ~~~ mem ~~~ profile
     stl ~~~ string ~~~ test
 ```
-
-## Potential Reviewers
-Before comfortably marking many of the existing APIs as **1.0**, we'd like to get more eyes on them. At the moment the priority is **NOT** new features or implementation details. Many of these APIs are extremely minimal and that's on purpose and can be added to later.
-
-### Extendable
-The 1st priority of these reviews is ensuring the APIs going into **1.0** do not box us in. An example of this could be something like this:
-
-```c
-
-// initial design
-plShaderModule pl_compile_glsl(const char* pcShader, const char* pcEntryFunc, bool bIncludeDebugInfo);
-
-// better design
-plShaderModule pl_compile_glsl(const char* pcShader, const char* pcEntryFunc, plShaderOptions*);
-```
-
-In this particular case, some obvious thought into the compiling shaders would have quickly revealed many additional parameters you may or may not want to add in the future. With the initial design, you would be forced to either break the API or add additional functions (further complicating the API). A better design in this case would be to pack options into a struct so additional members could be added in the future. This is **not** to say we should just have this apply to every function. Simplicity plays an important factor and if there truly is no foreseeable reason to need more parameters, then choose the simpler API.
-
-The "tools" for adding additional functionality looks something like this:
-1. Add additional flags 
-2. Add additional members to descriptor/options parameter
-3. Add "extended" version function with new parameters `pl_compile_glsl_ext(...)`
-4. Add new function
-These are in order of preference.
-
-### Compacting
-
-Another thing to consider is "compacting" an API. For example:
-
-```c
-// typical memory allocation functions
-void* pl_alloc(size_t);          // allocate new memory
-void  pl_free(void*);            // free memory
-void* pl_realloc(void*, size_t); // reallocate memory
-```
-If you spent some time considering this API, you'd realize the API can be simplified to just the `pl_realloc(...)`. For reallocations, just use the function like expected. To free memory, pass in the pointer and a size of 0. To allocator for the first time, just pass **NULL** for the data and a size > 0:
-
-```c
-// allocate new memory
-int* iData = pl_realloc(NULL, 1024);
-
-// reallocate memory
-iData = pl_realloc(iData, 2048);
-
-// free memory
-pl_realloc(iData, 0);
-```
-
-This is a more compact design. For users who prefer the less compact design, that can easily be created on top with either macros, inline functions, or regular functions.
-
-More examples will be added. Please open an issue to discuss any review items.
