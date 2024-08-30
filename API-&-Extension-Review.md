@@ -25,7 +25,7 @@ plShaderModule pl_compile_glsl(const char* pcShader, const char* pcEntryFunc, pl
 
 In this particular case, some obvious thought into the compiling shaders would have quickly revealed many additional parameters you may or may not want to add in the future. With the initial design, you would be forced to either break the API or add additional functions (further complicating the API). A better design in this case would be to pack options into a struct so additional members could be added in the future. This is **not** to say we should just have this apply to every function. Simplicity plays an important factor and if there truly is no foreseeable reason to need more parameters, then choose the simpler API.
 
-The "tools" for adding additional functionality looks something like this:
+The "tools" for adding additional functionality looks something like this (in order of preference):
 1. Add additional flags 
 2. Add additional members to descriptor/options parameter
 3. Add "extended" version function with new parameters `pl_compile_glsl_ext(...)`
