@@ -18,10 +18,9 @@ From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone --recursive https://github.com/pilot-light/pilotlight
 cd pilotlight/scripts
-python gen_build.py
 python download_assets.py
 cd ../src
-build.bat
+build_win32.bat
 ```
 Binaries will be in _pilotlight/out/_.
 
@@ -37,11 +36,10 @@ From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone --recursive https://github.com/pilot-light/pilotlight
 cd pilotlight/scripts
-python3 gen_build.py
 python3 download_assets.py
 cd ../src
-chmod +x build.sh
-./build.sh
+chmod +x build_linux.sh
+./build_linux.sh
 ```
 Binaries will be in _pilotlight/out/_.
 
@@ -57,10 +55,9 @@ From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone --recursive https://github.com/pilot-light/pilotlight
 cd pilotlight/scripts
-python3 gen_build.py
 python3 download_assets.py
 cd ../src
-chmod +x build.sh
-./build.sh
+chmod +x build_macos.sh
+./build_macos.sh
 ```
 Binaries will be in _pilotlight/out/_.
