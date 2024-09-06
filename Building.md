@@ -2,7 +2,7 @@
 # Building
 The build process for _Pilot Light_ is simple and will stay that way. We **do not** use a build system. You can use whatever editor or IDE you want. We prefer to use [Visual Studio Code](https://code.visualstudio.com) which in our opinion provides the most uniform experience across multiple platforms.
 
-If you are using **Visual Studio Code**, run `python setup.py` from terminal to generate the _.vscode_ folder we use and continue to the appropriate operating system section below.
+If you are using **Visual Studio Code**, run `python scripts/setup.py` from terminal to generate the _.vscode_ folder we use and continue to the appropriate operating system section below.
 
 ## Windows
 
