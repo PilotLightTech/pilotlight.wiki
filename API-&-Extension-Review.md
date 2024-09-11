@@ -4,9 +4,9 @@
 * [Status](#status)
   * [Legend](#status-legend)
   * [Core](#core)
-  * [Extensions](#extensions)
+  * [Extension](#extension)
   * [Libraries](#libraries)
-* [Extension Interdependencies](#extension-interdependencies)
+* [API Interdependencies](#api-interdependencies)
 
 ## Potential Reviewers
 Before comfortably marking many of the existing APIs as **1.0**, we'd like to get more eyes on them. At the moment the priority is **NOT** new features or implementation details. Many of these APIs are extremely minimal and that's on purpose and can be added to later.
@@ -91,30 +91,26 @@ The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs ar
 | | Threads | 🟢 :memo: :traffic_light: | basic thread & synchronization primitives |
 | | Atomics | 🟡 :memo: :traffic_light: | basic atomic primitives |
 
-### Extensions
+### Extension
 If some functionality can be an extension, then it should be. Most of the real work is put into the extensions which are found in the [extensions](https://github.com/PilotLightTech/pilotlight/tree/master/extensions) directory.
 The _**Standard**_ extensions are those included directly in the _Pilot Light_ code base.
 The current status of the APIs provided by these extensions can be found in the table below:
 
-| Extension | API | Status | File | Description |
-| --------- | --- | ------ | ---- | ----------- |
-| Image | | 🟢 :memo: :traffic_light: | [pl_image_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_image_ext.h) | image loading |
-| Stats | | 🟢 :memo: :traffic_light: | [pl_stats_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_stats_ext.h) | statistics |
-| Rect Pack | | 🟢 :memo: :traffic_light: | [pl_rect_pack_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_rect_pack_ext.h) | rectangle packing |
-| Job | | 🟢 :memo: :traffic_light: | [pl_job_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_job_ext.h) | basic job system |
-| Model Loader | | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
-| GPU Allocators | | 🟡 :memo: :traffic_light: | [pl_gpu_allocators_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_gpu_allocators_ext.h) | GPU allocators |
-| Shader | | 🟢 :memo: :traffic_light: | [pl_shader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_shader_ext.h) | shader compiling |
-| Draw | | 🟢 :memo: :traffic_light: | [pl_draw_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_ext.h) | 2D/3D drawing |
-| UI | | 🟡 :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
-| Resource Manager | | 🔴 :memo: :traffic_light: | [pl_resource_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_resource_ext.h) | resource manager |
-| Renderer | | 🔴 :memo: | [pl_ref_renderer_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ref_renderer_ext.h) | reference renderer |
-| Graphics | | | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
-| | Graphics | 🟡 :memo: | 
-| | Device | 🟡 :memo: | | GPU abstraction for resource creation |
-| ECS | | | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
-| | ECS | 🟡 :memo: :traffic_light: | | entity component system |
-| | Camera | 🟢 :memo: :traffic_light: | | camera functionality |
+| API | Status | File | Description |
+| --- | ------ | ---- | ----------- |
+| Image | 🟢 :memo: :traffic_light: | [pl_image_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_image_ext.h) | image loading |
+| Stats | 🟢 :memo: :traffic_light: | [pl_stats_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_stats_ext.h) | statistics |
+| Rect Pack | 🟢 :memo: :traffic_light: | [pl_rect_pack_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_rect_pack_ext.h) | rectangle packing |
+| Job | 🟢 :memo: :traffic_light: | [pl_job_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_job_ext.h) | basic job system |
+| Model Loader | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
+| GPU Allocators | 🟡 :memo: :traffic_light: | [pl_gpu_allocators_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_gpu_allocators_ext.h) | GPU allocators |
+| Shader | 🟢 :memo: :traffic_light: | [pl_shader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_shader_ext.h) | shader compiling |
+| Draw | 🟢 :memo: :traffic_light: | [pl_draw_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_ext.h) | 2D/3D drawing |
+| UI | 🟡 :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
+| Resource Manager | 🔴 :memo: :traffic_light: | [pl_resource_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_resource_ext.h) | resource manager |
+| Renderer | 🔴 :memo: | [pl_renderer_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ref_renderer_ext.h) | reference renderer |
+| Graphics | 🟡 :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
+| ECS | 🟡 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
 
 ### Libraries
 The _**Libraries**_ are referring to the [STB](https://github.com/nothings/stb) style libraries found in the [libs](https://github.com/PilotLightTech/pilotlight/tree/master/libs) directory. These are completely standalone libraries. The status of this can be seen below:
@@ -131,8 +127,8 @@ The _**Libraries**_ are referring to the [STB](https://github.com/nothings/stb) 
 | String | 🟢 :memo: :traffic_light: | [pl_string.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_string.h) | string utilities |
 | Testing | 🟢 :memo: | [pl_test.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_test.h) | minimal testing library |
 
-## Extension Interdependencies
-From an API standpoint, most of the extensions are standalone. However, it is worth noting that some of their internal implementations do have interdependencies. Extensions are meant to be built upon by users however we do try to minimize interdependencies internally. For reference, the current interdependencies can be seen in the graph below:
+## API Interdependencies
+From an API standpoint, most of the APIs are standalone. However, it is worth noting that some of their internal implementations do have interdependencies. Extensions are meant to be built upon by users however we do try to minimize interdependencies internally. For reference, the current interdependencies can be seen in the graph below:
 
 ```mermaid
 flowchart BT
@@ -184,9 +180,9 @@ flowchart BT
 ```
 
 Some notes about the above graph:
-* All extensions depend on **_Core_** APIs. We do not show this.
-* Some extensions depend on OS provided APIs. This is shown since those APIs are considered optional.
-* Some extensions that aren't currently used by other extensions are not shown.
+* All APIs depend on **_Core_** APIs. We do not show this.
+* Some APIs depend on OS provided APIs. This is shown since those APIs are considered optional.
+* Some APIs that aren't currently used by other APIs are not shown.
 
 This can also be visualized somewhat as layers:
 
