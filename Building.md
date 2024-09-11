@@ -7,6 +7,7 @@ If you are using **Visual Studio Code**, run `python scripts/setup.py` from term
 ## Windows
 
 ### Requirements
+* [python 3](https://www.python.org/downloads/)
 * [git](https://git-scm.com)
 * [Vulkan SDK](https://www.lunarg.com/vulkan-sdk/)
 * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) or greater (just for the toolchain) with the following workflows:
