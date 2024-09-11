@@ -16,11 +16,12 @@ If you are using **Visual Studio Code**, run `python scripts/setup.py` from term
 ### Instructions
 From within a local directory, enter the following commands in your terminal:
 ```bash
-git clone --recursive https://github.com/pilot-light/pilotlight
+git clone https://github.com/pilot-light/pilotlight
 cd pilotlight/scripts
 python download_assets.py
+python gen_build.py
 cd ../src
-build_win32.bat
+build.bat
 ```
 Binaries will be in _pilotlight/out/_.
 
@@ -34,12 +35,13 @@ Binaries will be in _pilotlight/out/_.
 ### Instructions
 From within a local directory, enter the following commands in your terminal:
 ```bash
-git clone --recursive https://github.com/pilot-light/pilotlight
+git clone https://github.com/pilot-light/pilotlight
 cd pilotlight/scripts
 python3 download_assets.py
+python3 gen_build.py
 cd ../src
-chmod +x build_linux.sh
-./build_linux.sh
+chmod +x build.sh
+./build.sh
 ```
 Binaries will be in _pilotlight/out/_.
 
@@ -53,11 +55,12 @@ Binaries will be in _pilotlight/out/_.
 ### Instructions
 From within a local directory, enter the following commands in your terminal:
 ```bash
-git clone --recursive https://github.com/pilot-light/pilotlight
+git clone https://github.com/pilot-light/pilotlight
 cd pilotlight/scripts
 python3 download_assets.py
+python3 gen_build.py
 cd ../src
-chmod +x build_macos.sh
-./build_macos.sh
+chmod +x build.sh
+./build.sh
 ```
 Binaries will be in _pilotlight/out/_.
