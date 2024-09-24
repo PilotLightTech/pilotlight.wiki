@@ -87,7 +87,7 @@ The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs ar
 | | Window | 🟢 :memo: :traffic_light: | OS windowing |
 | | Library | 🟢 :memo: :traffic_light: | shared library loading (dlls/so files) |
 | | File | 🟢 :memo: :traffic_light: | simple file IO |
-| | UDP | 🟢 :memo: :traffic_light: | UDP API |
+| | Network | 🟢 :memo: :traffic_light: | UDP/TCP API |
 | | Threads | 🟢 :memo: :traffic_light: | basic thread & synchronization primitives |
 | | Atomics | 🟡 :memo: :traffic_light: | basic atomic primitives |
 
