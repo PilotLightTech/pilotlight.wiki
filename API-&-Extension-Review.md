@@ -86,7 +86,7 @@ The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs ar
 | | IO | ✔️ :memo: :traffic_light: | keyboard + mouse + event input/output |
 | | Memory | ✔️ :memo: :traffic_light: | general memory allocator for tracking |
 | OS | | | provided by OS backends |
-| | Window | 🟢 :memo: :traffic_light: | OS windowing |
+| | Window | ✔️ :memo: :traffic_light: | OS windowing |
 | | Library | 🟡 :memo: :traffic_light: | shared library loading (dlls/so files) |
 | | File | 🟢 :memo: :traffic_light: | simple file IO |
 | | Network | ✔️ :memo: :traffic_light: | UDP/TCP API |
