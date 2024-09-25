@@ -90,7 +90,7 @@ The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs ar
 | | Library | 🟡 :memo: :traffic_light: | shared library loading (dlls/so files) |
 | | File | 🟢 :memo: :traffic_light: | simple file IO |
 | | Network | ✔️ :memo: :traffic_light: | UDP/TCP API |
-| | Threads | 🟢 :memo: :traffic_light: | basic thread & synchronization primitives |
+| | Threads | ✔️ :memo: :traffic_light: | basic thread & synchronization primitives |
 | | Atomics | 🟡 :memo: :traffic_light: | basic atomic primitives |
 | | Virtual Memory| ✔️ :memo: :traffic_light: | virtual memory access |
 
