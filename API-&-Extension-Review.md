@@ -92,6 +92,7 @@ The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs ar
 | | Network | ✔️ :memo: :traffic_light: | UDP/TCP API |
 | | Threads | 🟢 :memo: :traffic_light: | basic thread & synchronization primitives |
 | | Atomics | 🟡 :memo: :traffic_light: | basic atomic primitives |
+| | Virtual Memory| ✔️ :memo: :traffic_light: | virtual memory access |
 
 ### Extension
 If some functionality can be an extension, then it should be. Most of the real work is put into the extensions which are found in the [extensions](https://github.com/PilotLightTech/pilotlight/tree/master/extensions) directory.
