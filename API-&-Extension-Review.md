@@ -75,19 +75,21 @@ The status symbols found below will be used throughout this document, but I will
 
 ### Core
 The _**Core**_ of _Pilot Light_ is very small and entirely contained in the [src](https://github.com/PilotLightTech/pilotlight/tree/master/src) directory.
-The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs are provided in the [_pilotlight.h_](https://github.com/PilotLightTech/pilotlight/tree/master/src/pilotlight.h) header file and are **required** by any _Pilot Light_ application. The **_OS_** category APIs are optional and provided by the [_pl_os.h_](https://github.com/PilotLightTech/pilotlight/tree/master/src/pl_os.h) header file. The current status of these APIs can be found in the table below:
+The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs are provided in the [_pl.h_](https://github.com/PilotLightTech/pilotlight/tree/master/src/pl.h) header file and are **required** by any _Pilot Light_ application. The **_OS_** category APIs are optional and provided by the [_pl_os.h_](https://github.com/PilotLightTech/pilotlight/tree/master/src/pl_os.h) header file. The current status of these APIs can be found in the table below:
 
 | | API | Status | Description |
 | ---- | --- | ------ | ----------- |
 | Base | | | platform agnostic systems |
 | | API Registry | ✔️ :memo: :traffic_light: |
-| | Data Registry | 🟡 :memo: :traffic_light: |
-| | IO | 🟡 :memo: :traffic_light: | keyboard + mouse + event input/output |
+| | Data Registry | ✔️ :memo: :traffic_light: |
+| | Extension Registry | ✔️ :memo: :traffic_light: |
+| | IO | ✔️ :memo: :traffic_light: | keyboard + mouse + event input/output |
+| | Memory | ✔️ :memo: :traffic_light: | general memory allocator for tracking |
 | OS | | | provided by OS backends |
 | | Window | 🟢 :memo: :traffic_light: | OS windowing |
-| | Library | 🟢 :memo: :traffic_light: | shared library loading (dlls/so files) |
+| | Library | 🟡 :memo: :traffic_light: | shared library loading (dlls/so files) |
 | | File | 🟢 :memo: :traffic_light: | simple file IO |
-| | Network | 🟢 :memo: :traffic_light: | UDP/TCP API |
+| | Network | ✔️ :memo: :traffic_light: | UDP/TCP API |
 | | Threads | 🟢 :memo: :traffic_light: | basic thread & synchronization primitives |
 | | Atomics | 🟡 :memo: :traffic_light: | basic atomic primitives |
 
