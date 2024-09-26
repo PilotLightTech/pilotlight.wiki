@@ -120,7 +120,7 @@ The _**Libraries**_ are referring to the [STB](https://github.com/nothings/stb) 
 
 | Library | Status | File | Description |
 | ------- |------- | ---- | ----------- |
-| Data Structures | 🟢 :memo: :traffic_light: | [pl_ds.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_ds.h) | minimal data structures |
+| Data Structures | ✔️ :memo: :traffic_light: | [pl_ds.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_ds.h) | minimal data structures |
 | JSON | 🟢 :memo: :traffic_light: | [pl_json.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_json.h) | JSON parser |
 | Log | 🟡 :memo: :traffic_light: | [pl_log.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_log.h) | logger |
 | Math | 🟢 :memo: :traffic_light: | [pl_math.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_math.h) | math |
