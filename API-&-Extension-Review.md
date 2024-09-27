@@ -103,7 +103,7 @@ The current status of the APIs provided by these extensions can be found in the 
 | --- | ------ | ---- | ----------- |
 | Image | 🟢 :memo: :traffic_light: | [pl_image_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_image_ext.h) | image loading |
 | Stats | ✔️ :memo: :traffic_light: | [pl_stats_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_stats_ext.h) | statistics |
-| Rect Pack | 🟢 :memo: :traffic_light: | [pl_rect_pack_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_rect_pack_ext.h) | rectangle packing |
+| Rect Pack | ✔️ :memo: :traffic_light: | [pl_rect_pack_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_rect_pack_ext.h) | rectangle packing |
 | Job | ✔️ :memo: :traffic_light: | [pl_job_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_job_ext.h) | basic job system |
 | Model Loader | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
 | GPU Allocators | 🟡 :memo: :traffic_light: | [pl_gpu_allocators_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_gpu_allocators_ext.h) | GPU allocators |
