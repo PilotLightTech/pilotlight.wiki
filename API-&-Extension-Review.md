@@ -124,11 +124,11 @@ The _**Libraries**_ are referring to the [STB](https://github.com/nothings/stb) 
 | JSON | 🟢 :memo: :traffic_light: | [pl_json.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_json.h) | JSON parser |
 | Log | 🟡 :memo: :traffic_light: | [pl_log.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_log.h) | logger |
 | Math | 🟢 :memo: :traffic_light: | [pl_math.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_math.h) | math |
-| Memory | 🟡 :memo: :traffic_light: | [pl_memory.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_memory.h) | memory allocators |
+| Memory | ✔️ :memo: :traffic_light: | [pl_memory.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_memory.h) | memory allocators |
 | Profiler | 🟡 :memo: :traffic_light: | [pl_profile.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_profile.h) | profiler |
-| STL | 🟢 :memo: :traffic_light: | [pl_stl.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_stl.h) | STL File parser |
+| STL | ✔️ :memo: :traffic_light: | [pl_stl.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_stl.h) | STL File parser |
 | String | 🟢 :memo: :traffic_light: | [pl_string.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_string.h) | string utilities |
-| Testing | 🟢 :memo: | [pl_test.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_test.h) | minimal testing library |
+| Testing | ✔️ :memo: | [pl_test.h](https://github.com/PilotLightTech/pilotlight/blob/master/libs/pl_test.h) | minimal testing library |
 
 ## API Interdependencies
 From an API standpoint, most of the APIs are standalone. However, it is worth noting that some of their internal implementations do have interdependencies. Extensions are meant to be built upon by users however we do try to minimize interdependencies internally. For reference, the current interdependencies can be seen in the graph below:
