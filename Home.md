@@ -10,6 +10,7 @@ Welcome to the Pilot Light wiki!
   * [Application](#application) 
   * [Extensions](#extensions)
   * [Build System](#build-system)
+  * [Notes](#notes)
 * [Current Status](#current-status)
 
 ## How Do I Contribute?
@@ -122,6 +123,12 @@ PL_EXPORT void pl_unload_ext(plApiRegistryI* ptApiRegistry, bool bReload);
 
 ### Build System
 The project does not have a typical build system. We prefer to just use plain batch/bash scripts that directly call the compiler. However, this starts to be hard to maintain when supporting multiple platforms and target binaries. It can also be error prone. So I built our own little build system (called pl-build). It is entirely contained in the [pl_build](https://github.com/PilotLightTech/pilotlight/tree/master/pl_build) folder. It is standalone and can also be found on [pypi](https://pypi.org/project/pl-build/). It is python based. It simply outputs the final build scripts for each platform. You can see how we use it in the [scripts](https://github.com/PilotLightTech/pilotlight/tree/master/scripts) folder.
+
+### Notes
+Some of the following things may be interesting to some:
+* header files are not allowed to include other header files (with the exception of system headers)
+* everything is hot reloadable
+* we utilize unity builds often
 
 ## Current Status
 With a very modular project like this, different components are following their own versioning. There are individual versions for the core runtime, individual libs, build system, and extensions. It is also worth noting that I take semantic versions very serious and do not like increasing the major number often. So "1.0" is a big deal for me! The statuses currently:
