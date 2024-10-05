@@ -27,7 +27,7 @@ In the ideal situation, everything would be [STB style](https://github.com/nothi
 ## Architecture
 The overall architecture takes inspiration from the now nonexistent **The Machinery** game engine. This architecture is very plugin (what I call extension) based. If something can be an extension, then it should be! Functionality is provided by APIs which are structs of function pointers. 
 
-An example of one of these APIs look like this:
+An example of one of these APIs might look something like this:
 
 ```c
 typedef struct _plJobI
