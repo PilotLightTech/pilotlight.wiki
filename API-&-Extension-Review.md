@@ -30,6 +30,7 @@ The "tools" for adding additional functionality looks something like this (in or
 2. Add additional members to descriptor/options parameter
 3. Add "extended" version function with new parameters `pl_compile_glsl_ext(...)`
 4. Add new function
+
 These are in order of preference.
 
 ### Compacting
