@@ -105,15 +105,15 @@ The current status of the APIs provided by these extensions can be found in the 
 | Stats | ✔️ :memo: :traffic_light: | [pl_stats_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_stats_ext.h) | statistics |
 | Rect Pack | ✔️ :memo: :traffic_light: | [pl_rect_pack_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_rect_pack_ext.h) | rectangle packing |
 | Job | ✔️ :memo: :traffic_light: | [pl_job_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_job_ext.h) | basic job system |
-| Model Loader | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
 | GPU Allocators | ✔️ :memo: :traffic_light: | [pl_gpu_allocators_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_gpu_allocators_ext.h) | GPU allocators |
 | Shader | ✔️ :memo: :traffic_light: | [pl_shader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_shader_ext.h) | shader compiling |
+| Graphics | 🟢 :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
 | Draw | 🟢 :memo: :traffic_light: | [pl_draw_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_ext.h) | 2D/3D drawing |
-| UI | 🟡 :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
+| UI | 🟢 :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
+| ECS | 🟢 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
+| Model Loader | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
 | Resource Manager | 🔴 :memo: :traffic_light: | [pl_resource_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_resource_ext.h) | resource manager |
 | Renderer | 🔴 :memo: | [pl_renderer_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ref_renderer_ext.h) | reference renderer |
-| Graphics | 🟡 :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
-| ECS | 🟡 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
 
 ### Libraries
 The _**Libraries**_ are referring to the [STB](https://github.com/nothings/stb) style libraries found in the [libs](https://github.com/PilotLightTech/pilotlight/tree/master/libs) directory. These are completely standalone libraries. The status of this can be seen below:
