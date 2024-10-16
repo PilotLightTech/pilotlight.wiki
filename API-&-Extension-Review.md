@@ -6,7 +6,6 @@
   * [Core](#core)
   * [Extension](#extension)
   * [Libraries](#libraries)
-* [API Interdependencies](#api-interdependencies)
 
 ## Potential Reviewers
 Before comfortably marking many of the existing APIs as **1.0**, we'd like to get more eyes on them. At the moment the priority is **NOT** new features or implementation details. Many of these APIs are extremely minimal and that's on purpose and can be added to later.
