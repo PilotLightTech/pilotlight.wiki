@@ -377,7 +377,9 @@ Compilers are used to specify different settings based on a compiler. This is us
 The context managers for projects, targets, configurations, and platforms form a hierarchy of scopes. Settings applied at a higher scope are inherited by lower scopes. Taking advantage of this feature reduces code duplication significantly and is encouraged. For example if a specific target has the source file `main.c` shared across all configurations, platforms, and compilers, you can just use `add_source_files("main.c")` once at the target scope instead of at each compiler scope (the lowest scope).
 
 ## Profiles
-In the same spirit of _Scopes_, _Profiles_ aim to reduce code duplication. Instead of being scope based, _Profiles_ are filter based. You can apply settings across a project to anything that matches the filters. You can filter based on compiler, platform, configuration, target, and target type. For example, if you wanted to apply a certain set of compiler and linker flags to anything using the "gcc" compiler and "debug" configuration you could do that. For example:
+In the same spirit of _Scopes_, _Profiles_ aim to reduce code duplication. Instead of being scope based, _Profiles_ are filter based. You can apply settings across a project to anything that matches the filters. You can filter based on compiler, platform, configuration, target, and target type.
+
+For example, if you wanted to apply a certain set of compiler and linker flags to anything using the "gcc" compiler and "debug" configuration you could do that:
 
 ```python
 pl.add_profile(configuration_filter=["debug"], compiler_filter=["gcc"],
@@ -386,7 +388,7 @@ pl.add_profile(configuration_filter=["debug"], compiler_filter=["gcc"],
 ```
 
 > [!NOTE]
-> Settings a filter to **None** ignores that filter
+> Setting a filter to **None** ignores that filter
 
 ## Backends
 Under construction.
