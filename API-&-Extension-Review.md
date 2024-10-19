@@ -92,7 +92,7 @@ The _**Core**_ APIs are split into 2 categories. The _**Base**_ category APIs ar
 | | Network | ✔️ :memo: :traffic_light: | UDP/TCP API |
 | | Threads | ✔️ :memo: :traffic_light: | basic thread & synchronization primitives |
 | | Atomics | ✔️ :memo: :traffic_light: | basic atomic primitives |
-| | Virtual Memory| ✔️ :memo: :traffic_light: | virtual memory access |
+| | Virtual Memory | ✔️ :memo: :traffic_light: | virtual memory access |
 
 ### Extension
 If some functionality can be an extension, then it should be. Most of the real work is put into the extensions which are found in the [extensions](https://github.com/PilotLightTech/pilotlight/tree/master/extensions) directory.
@@ -107,11 +107,12 @@ The current status of the APIs provided by these extensions can be found in the 
 | Job | ✔️ :memo: :traffic_light: | [pl_job_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_job_ext.h) | basic job system |
 | GPU Allocators | ✔️ :memo: :traffic_light: | [pl_gpu_allocators_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_gpu_allocators_ext.h) | GPU allocators |
 | Shader | ✔️ :memo: :traffic_light: | [pl_shader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_shader_ext.h) | shader compiling |
-| Graphics | 🟢 :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
-| Draw | 🟢 :memo: :traffic_light: | [pl_draw_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_ext.h) | 2D/3D drawing |
-| UI | 🟢 :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
-| ECS | 🟢 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
+| Draw | 🟡 :memo: :traffic_light: | [pl_draw_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_ext.h) | 2D/3D drawing |
+| UI | 🟡 :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
+| ECS | 🟡 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
 | Model Loader | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
+| Graphics | 🟡 :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
+| Draw Backend | 🟡 :memo: | [pl_draw_backend_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_backend_ext.h) | draw backend using pl_graphics_ext.h |
 | Resource Manager | 🔴 :memo: :traffic_light: | [pl_resource_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_resource_ext.h) | resource manager |
 | Renderer | 🔴 :memo: | [pl_renderer_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ref_renderer_ext.h) | reference renderer |
 
