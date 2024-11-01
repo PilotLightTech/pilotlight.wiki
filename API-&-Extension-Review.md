@@ -111,8 +111,8 @@ The current status of the APIs provided by these extensions can be found in the 
 | UI | ✔️ :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
 | ECS | 🟡 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
 | Model Loader | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
-| Graphics | 🟡 :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
-| Draw Backend | 🟡 :memo: | [pl_draw_backend_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_backend_ext.h) | draw backend using pl_graphics_ext.h |
+| Graphics | ✔️ :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
+| Draw Backend | ✔️ :memo: | [pl_draw_backend_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_backend_ext.h) | draw backend using pl_graphics_ext.h |
 | Resource Manager | 🔴 :memo: :traffic_light: | [pl_resource_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_resource_ext.h) | resource manager |
 | Renderer | 🔴 :memo: | [pl_renderer_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ref_renderer_ext.h) | reference renderer |
 
