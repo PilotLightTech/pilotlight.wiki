@@ -1,5 +1,7 @@
 Welcome to the Pilot Light wiki!
 
+UNDER CONSTRUCTION
+
 ## Table of Contents
 
 * [How Do I Contribute?](#how-do-i-contribute)
@@ -84,17 +86,6 @@ pl_load_job_ext(plApiRegistryI* ptApiRegistry, bool bReload)
         .dispatch_batch   = pl__dispatch_batch
     };
     pl_set_api(ptApiRegistry, plJobI, &tApi);
-
-    if(bReload)
-    {
-        gptJobCtx = gptDataRegistry->get_data("plJobContext");
-    }
-    else
-    {
-        static plJobContext gtJobCtx = {0};
-        gptJobCtx = &gtJobCtx;
-        gptDataRegistry->set_data("plJobContext", gptJobCtx);
-    }
 }
 
 PL_EXPORT void
