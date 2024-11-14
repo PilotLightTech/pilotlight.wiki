@@ -60,20 +60,31 @@ The APIs are accessed through the API registry which has the following API:
 ```c
 typedef struct _plApiRegistryI
 {
-    const void* (*add)   (const char* pcName, const void* pInterface);
-    void        (*remove)(const void* pInterface);
-    const void* (*first) (const char* pcName);
-    const void* (*next)  (const void* pPrevInterface);
+    const void* (*set_api)   (const char* name, plVersion, const void* api, size_t interfaceSize);
+    const void* (*get_api)   (const char* name, plVersion);
+    void        (*remove_api)(const void* api);
 } plApiRegistryI;
+
+// some of the helper macros
+#define pl_set_api(ptApiReg, TYPE, ptr)
+#define pl_get_api_latest(ptApiReg, TYPE)
 ```
 
 The APIs are provided by the core runtime and by extensions. Extensions are just dynamic libraries that provide a load and unload function. You can see an example of these functions for the extension that provides the job system API shown above:
 
 ```c
-static void
+PL_EXPORT void
 pl_load_job_ext(plApiRegistryI* ptApiRegistry, bool bReload)
 {
-    ptApiRegistry->add(PL_API_JOB, pl_load_job_api());
+    const plJobI tApi = {
+        .initialize       = pl__initialize,
+        .cleanup          = pl__cleanup,
+        .wait_for_counter = pl__wait_for_counter,
+        .dispatch_jobs    = pl__dispatch_jobs,
+        .dispatch_batch   = pl__dispatch_batch
+    };
+    pl_set_api(ptApiRegistry, plJobI, &tApi);
+
     if(bReload)
     {
         gptJobCtx = gptDataRegistry->get_data("plJobContext");
@@ -86,10 +97,14 @@ pl_load_job_ext(plApiRegistryI* ptApiRegistry, bool bReload)
     }
 }
 
-static void
+PL_EXPORT void
 pl_unload_job_ext(plApiRegistryI* ptApiRegistry, bool bReload)
 {
-    ptApiRegistry->remove(pl_load_job_api());
+    if(bReload)
+        return;
+        
+    const plJobI* ptApi = pl_get_api_latest(ptApiRegistry, plJobI);
+    ptApiRegistry->remove_api(ptApi);
 }
 ```
 
@@ -99,7 +114,7 @@ The core of the engine is very small and entirely contained in the [src](https:/
 * Data Registry
 * Extension Registry
 
-It also provides APIs for those systems in addition to APIs for general memory allocation, keyboard/mouse input, etc. These APIs are required by all platform backends and are found in [pl.h](https://github.com/PilotLightTech/pilotlight/blob/master/src/pl.h). Backends also provide optional OS APIs for windows, libraries, files, networking, threads, atomics, and virtual memory (found in [pl_os.h](https://github.com/PilotLightTech/pilotlight/blob/master/src/pl_os.h)).
+It also provides APIs for those systems in addition to APIs for general memory allocation, keyboard/mouse input, etc. These APIs are required by all platform backends and are found in [pl.h](https://github.com/PilotLightTech/pilotlight/blob/master/src/pl.h).
 
 In addition to the above APIs and systems, the core is responsible for handling loading, unloading, and hot reloading of applications and extensions.
 
