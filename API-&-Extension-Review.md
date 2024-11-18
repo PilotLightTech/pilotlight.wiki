@@ -43,6 +43,9 @@ The current status of the APIs provided by these extensions can be found in the 
 
 | API | Status | File | Description |
 | --- | ------ | ---- | ----------- |
+| File | ✔️ :memo: :traffic_light:  | [pl_file_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_file_ext.h) | simple binary file API |
+| Library | ✔️ :memo: :traffic_light:  | [pl_library_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_library_ext.h) | shared library loading |
+| Window| ✔️ :memo: :traffic_light:  | [pl_window_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_window_ext.h) | simple windowing |
 | Network | ✔️ :memo: :traffic_light:  | [pl_network_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_network_ext.h) | UDP/TCP API |
 | Threads | ✔️ :memo: :traffic_light: | [pl_threads_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_threads_ext.h) | basic thread & synchronization primitives |
 | Atomics | ✔️ :memo: :traffic_light: | [pl_atomics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_atomics_ext.h) | basic atomic primitives |
