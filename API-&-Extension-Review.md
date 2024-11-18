@@ -31,10 +31,6 @@ The _**Core**_ APIs are found in the [_pl.h_](https://github.com/PilotLightTech/
 | | Data Registry | ✔️ :memo: :traffic_light: |
 | | Extension Registry | ✔️ :memo: :traffic_light: |
 | | IO | ✔️ :memo: :traffic_light: | keyboard + mouse + event input/output |
-| | Memory | ✔️ :memo: :traffic_light: | general memory allocator for tracking |
-| | Window | ✔️ :memo: :traffic_light: | OS windowing |
-| | Library | ✔️ :memo: :traffic_light: | shared library loading (dlls/so files) |
-| | File | ✔️ :memo: :traffic_light: | simple file IO |
 
 ### Extensions
 If some functionality can be an extension, then it should be. Most of the real work is put into the extensions which are found in the [extensions](https://github.com/PilotLightTech/pilotlight/tree/master/extensions) directory.
