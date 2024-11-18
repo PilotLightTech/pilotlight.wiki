@@ -55,6 +55,7 @@ The current status of the APIs provided by these extensions can be found in the 
 | Shader | ✔️ :memo: :traffic_light: | [pl_shader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_shader_ext.h) | shader compiling |
 | Draw | ✔️ :memo: :traffic_light: | [pl_draw_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_ext.h) | 2D/3D drawing |
 | UI | ✔️ :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
+| Profile | ✔️ :memo: :traffic_light:  | [pl_profile_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_profile_ext.h) | profiler |
 | Graphics | ✔️ :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
 | Draw Backend | ✔️ :memo: | [pl_draw_backend_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_backend_ext.h) | draw backend using pl_graphics_ext.h |
 | ECS | 🟡 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
