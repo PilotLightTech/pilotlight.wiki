@@ -39,6 +39,8 @@ The current status of the APIs provided by these extensions can be found in the 
 
 | API | Status | File | Description |
 | --- | ------ | ---- | ----------- |
+| Log | ✔️ :memo: :traffic_light:  | [pl_log_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_log_ext.h) | simple logger |
+| Profile | ✔️ :memo: :traffic_light:  | [pl_profile_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_profile_ext.h) | simple profiler |
 | File | ✔️ :memo: :traffic_light:  | [pl_file_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_file_ext.h) | simple binary file API |
 | Library | ✔️ :memo: :traffic_light:  | [pl_library_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_library_ext.h) | shared library loading |
 | Window| ✔️ :memo: :traffic_light:  | [pl_window_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_window_ext.h) | simple windowing |
