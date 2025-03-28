@@ -57,18 +57,20 @@ The current status of the APIs provided by these extensions can be found in the 
 | Shader | ✔️ :memo: :traffic_light: | [pl_shader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_shader_ext.h) | shader compiling |
 | Draw | ✔️ :memo: :traffic_light: | [pl_draw_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_ext.h) | 2D/3D drawing |
 | Console | ✔️ :memo: :traffic_light: | [pl_console_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_console_ext.h) |
-| Screen Log | ✔️ :memo: :traffic_light: | [pl_console_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_screen_log_ext.h) |
+| Screen Log | ✔️ :memo: :traffic_light: | [pl_screen_log_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_screen_log_ext.h) |
 | UI | ✔️ :memo: :traffic_light: | [pl_ui_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ui_ext.h) | debug UI |
 | Profile | ✔️ :memo: :traffic_light:  | [pl_profile_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_profile_ext.h) | profiler |
 | Graphics | ✔️ :memo: | [pl_graphics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_graphics_ext.h) | graphics API abstraction over Vulkan & Metal 2.0 |
 | Draw Backend | ✔️ :memo: | [pl_draw_backend_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_draw_backend_ext.h) | draw backend using pl_graphics_ext.h |
+| BVH | 🟡 :memo: | [pl_bvh_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_bvh_ext.h) |
+| Collision | 🟡 :memo: | [pl_collision_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_collision_ext.h) |
 | Physics | 🟡 :memo: | [pl_physics_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_physics_ext.h) |
 | Gizmo| 🟡 :memo: | [pl_gizmo_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_gizmo_ext.h) |
 | ECS | 🟡 :memo: | [pl_ecs_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_ext.h) |
 | ECS Tools | 🟡 :memo: | [pl_ecs_tools_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ecs_tools_ext.h) |
-| Tools | 🟡 :memo: | [pl_tools_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_tools_ext.h) |
+| Tools | ✔️ :memo: | [pl_tools_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_tools_ext.h) |
 | Model Loader | 🟡 :memo: | [pl_model_loader_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_model_loader_ext.h) | model loaders |
-| Resource Manager | 🔴 :memo: :traffic_light: | [pl_resource_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_resource_ext.h) | resource manager |
+| Resource Manager | 🟡 :memo: :traffic_light: | [pl_resource_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_resource_ext.h) | resource manager |
 | Renderer | 🔴 :memo: | [pl_renderer_ext.h](https://github.com/PilotLightTech/pilotlight/blob/master/extensions/pl_ref_renderer_ext.h) | reference renderer |
 
 ### Libraries
