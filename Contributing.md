@@ -25,6 +25,7 @@ Commit messages will follow a modified version of the [Conventional Commits Spec
 | refac | A code change that neither fixes a bug nor adds a feature |
 | perf | A code change that improves performance |
 | test | Adding missing tests or correcting existing tests |
+| revert | A revert |
 
 ### Example
 ```
