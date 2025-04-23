@@ -36,6 +36,9 @@ Binaries will be in _pilotlight/out/_.
 * X11 & XCB (`sudo apt install libx11-dev libx11-xcb-dev libxkbcommon-x11-dev libxcb-cursor-dev libxcb-xfixes0-dev libxcb-keysyms1-dev`)
 * X11 & XCB continued (`sudo apt install libxcursor-dev libxrandr-dev libxinerama-dev libgl-dev libxi-dev`)
 
+### Vulkan Environment Setup
+Though not explicitly required, those installing Vulkan for the first time may find this guide useful: [link](https://github.com/PilotLightTech/pilotlight/wiki/Linux-Vulkan-Setup).
+
 ### Instructions
 From within a local directory, enter the following commands in your terminal:
 ```bash
