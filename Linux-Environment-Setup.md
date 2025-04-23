@@ -36,9 +36,10 @@ sudo dnf install \
 ```
 
 ## Installing the VulkanSDK
-If installing Vulkan for the first time, run the following in a bash terminal to install the VulkanSDK Tarball for x86_64 systems. Note that $sdkVersion may be modified as needed.
+If installing Vulkan for the first time, run the following in a bash terminal to install the VulkanSDK Tarball for x86_64 systems. Note that `$sdkVersion` may be modified as needed.
 
-**For Ubuntu users:** Note that the Vulkan SDK can be installed via the default package manager. However, support for that method will be depreciated in May 2025 and the below method will be preferred going forward.
+> [!NOTE]  
+> For Ubuntu users, the Vulkan SDK can be installed via the default package manager. However, support will be depreciated in May 2025 and the below method will be preferred going forward.
 
 ```bash
 sdkVersion=1.3.236.0
