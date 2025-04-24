@@ -336,7 +336,7 @@ Inserts code after the current build step.
 Projects are the root scope used to contain all targets of the build.
 
 ## Targets
-Targets represent an actual binary produced by the build. The context manager has 2 arguments for specifying the target type and whether or not the target is hot reloadable.
+Targets represent an actual binary produced by the build. The context manager has 3 arguments for specifying the target type, whether or not the target is hot reloadable, and if the target should always be built.
 
 The following types of targets are:
 * `TargetType.EXECUTABLE` (default)
