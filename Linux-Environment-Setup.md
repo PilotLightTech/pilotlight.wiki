@@ -44,7 +44,7 @@ If installing Vulkan for the first time, run the following in a bash terminal to
 ```bash
 sdkVersion=1.4.335.0
 outDirectory=/opt/vulkansdk
-sdkTar=vulkansdk-linux-x86_64-$sdkVersion.tar.gz
+sdkTar=vulkansdk-linux-x86_64-$sdkVersion.tar.xz
 
 sudo rm -rf $outDirectory
 wget -P /tmp https://sdk.lunarg.com/sdk/download/$sdkVersion/linux/$sdkTar
