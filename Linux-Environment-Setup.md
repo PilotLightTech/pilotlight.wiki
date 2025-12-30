@@ -42,7 +42,7 @@ If installing Vulkan for the first time, run the following in a bash terminal to
 > For Ubuntu users, the Vulkan SDK can be installed via the default package manager. However, support will be depreciated in May 2025 and the below method will be preferred going forward.
 
 ```bash
-sdkVersion=1.3.236.0
+sdkVersion=1.4.335.0
 outDirectory=/opt/vulkansdk
 sdkTar=vulkansdk-linux-x86_64-$sdkVersion.tar.gz
 
