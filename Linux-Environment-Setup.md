@@ -56,7 +56,7 @@ sudo wget -P $outDirectory https://sdk.lunarg.com/sdk/download/$sdkVersion/linux
 
 Additionally, append the following to your bash environment (e.g. `~/.bashrc`), again updating the version number as needed:
 ```bash
-export VULKAN_SDK=/opt/vulkansdk/1.3.236.0/x86_64
+export VULKAN_SDK=/opt/vulkansdk/1.4.335.0/x86_64
 export PATH=$VULKAN_SDK/bin:$PATH
 export LD_LIBRARY_PATH=$VULKAN_SDK/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
 export VK_LAYER_PATH=$VULKAN_SDK/etc/vulkan/explicit_layer.d
