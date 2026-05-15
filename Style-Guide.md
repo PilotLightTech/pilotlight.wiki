@@ -44,8 +44,8 @@ char          cVariable;
 unsigned char ucVariable;
 
 // enums & typedefs
-plSomeEnum    tVariable;
-plSomeStruct  tVariable;
+plSomeEnum    eVariable;
+plSomeStruct  eVariable;
 
 // pointers
 int*          piVariable;
@@ -135,7 +135,7 @@ enum plChannelType_
 };
 
 // variable
-plChannelType tMyChanelType = PL_CHANNEL_TYPE_CONSOLE;
+plChannelType eMyChanelType = PL_CHANNEL_TYPE_CONSOLE;
 ```
 
 <h2 align="center">Functions</h2>
