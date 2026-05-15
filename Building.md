@@ -21,9 +21,7 @@ If you are using **Visual Studio Code**, run `python scripts/setup.py` from term
 From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone https://github.com/PilotLightTech/pilotlight
-cd pilotlight/scripts
-python download_assets.py
-cd ../src
+cd pilotlight/src
 build_win32.bat
 ```
 Binaries will be in _pilotlight/out/_.
@@ -42,9 +40,7 @@ Those installing the required packages may find the following guide useful: [lin
 From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone https://github.com/PilotLightTech/pilotlight
-cd pilotlight/scripts
-python3 download_assets.py
-cd ../src
+cd pilotlight/src
 chmod +x build_linux.sh
 ./build_linux.sh
 ```
@@ -61,9 +57,7 @@ Binaries will be in _pilotlight/out/_.
 From within a local directory, enter the following commands in your terminal:
 ```bash
 git clone https://github.com/PilotLightTech/pilotlight
-cd pilotlight/scripts
-python3 download_assets.py
-cd ../src
+cd pilotlight/src
 chmod +x build_macos.sh
 ./build_macos.sh
 ```
