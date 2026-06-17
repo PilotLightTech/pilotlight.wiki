@@ -62,3 +62,6 @@ chmod +x build_macos.sh
 ./build_macos.sh
 ```
 Binaries will be in _pilotlight/out/_.
+
+## Additional Assets
+Run the **download_assets.py** script with the "-gltf" and "-dev" options.
