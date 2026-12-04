@@ -45,7 +45,7 @@ unsigned char ucVariable;
 
 // enums & typedefs
 plSomeEnum    eVariable;
-plSomeStruct  eVariable;
+plSomeStruct  tVariable;
 
 // pointers
 int*          piVariable;
@@ -61,7 +61,6 @@ uint64_t      aulVariable[16];
 plSomeEnum    atVariable[16];
       // ... //
 char          acVariable[16];
-void          avVariable[16];
 
 // stretchy buffers
 int*          sbiVariable;
@@ -116,7 +115,7 @@ typedef struct _plPerson
 Guidelines:
 1. enum names **shall** use camel case
 2. enum names **shall** be prefixed with "pl"
-3. enum names **shall** be appended with an underscore
+3. enum names **shall** be prepended with an underscore
 4. enums **shall** never be used as "types" directly
 5. enums **shall** be forward declared using "typedef int plSomeEnumName;"
 
@@ -127,7 +126,7 @@ Examples:
 typedef int plChannelType;
 
 // definition
-enum plChannelType_
+enum _plChannelType
 {
     PL_CHANNEL_TYPE_DEFAULT,
     PL_CHANNEL_TYPE_CONSOLE,
@@ -161,7 +160,7 @@ static float  pl__find_average(float fA, float fB);
 static void   pl__fill_buffer (char* pcBuffer, size_t szSize);
 
 // simple functions
-static inline pl__add_numbers(int iA, int iB) { return iA > iB ? iA : iB; }
+static inline int pl__add_numbers(int iA, int iB) { return iA > iB ? iA : iB; }
 
 // definitions
 
@@ -212,7 +211,7 @@ Examples:
 <h2 align="center">Header Files</h2>
 
 Guidelines:
-1. header file names **shall** be camel case
+1. header file names **shall** be snake_case
 2. header file names _should_ be short and concise.
 3. header file names **shall** be prefixed with "pl_"
 4. header file names **shall** be appended with the following for platform dependent headers:
